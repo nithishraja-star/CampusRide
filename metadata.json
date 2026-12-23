@@ -1,0 +1,6 @@
+{
+  "name": "CampusRide — College Bus Tracking System",
+  "description": "Real-time college bus tracking system with interactive route map, live ETAs, student alerts, driver trip console, and transport admin fleet dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
